@@ -1,0 +1,150 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Import theme styles */
+@import './styles/theme.css';
+
+@layer base {
+  body {
+    @apply bg-bg-light dark:bg-bg-dark text-text-primary dark:text-text-dark-primary font-body;
+    margin: 0;
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl;
+  }
+}
+
+@layer components {
+  /* EduExplore Button Styles */
+  .btn-primary {
+    @apply bg-accent-600 hover:bg-accent-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 shadow-sm hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary-600 hover:bg-secondary-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 shadow-sm hover:shadow-md;
+  }
+
+  .btn-outline {
+    @apply bg-transparent hover:bg-accent-50 text-accent-600 hover:text-accent-700 px-6 py-3 rounded-lg font-medium transition-all duration-300 border border-accent-200 hover:border-accent-300;
+  }
+
+  /* Professional Card Styles */
+  .card {
+    @apply bg-card-light dark:bg-card-dark rounded-xl shadow-sm hover:shadow-md transition-all duration-200 border border-neutral-200 dark:border-neutral-700;
+  }
+
+  .card-elevated {
+    @apply bg-card-elevated dark:bg-card-dark-elevated rounded-xl shadow-md hover:shadow-lg transition-all duration-200 border border-neutral-200 dark:border-neutral-600;
+  }
+
+  /* Purple Gradient Background Gradients */
+  .gradient-bg {
+    background: linear-gradient(to right, #4e54c8, #8f94fb);
+  }
+
+  .hero-gradient {
+    background: linear-gradient(to bottom right, #4e54c8, #6b73d9, #8f94fb);
+  }
+
+  .card-gradient {
+    @apply bg-gradient-to-r from-primary-50 to-secondary-50;
+  }
+
+  /* Purple Text Styles */
+  .text-gradient {
+    background: linear-gradient(to right, #4e54c8, #8f94fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-corporate {
+    @apply text-primary-700 dark:text-primary-300 font-semibold;
+  }
+
+  .text-professional {
+    @apply text-text-secondary dark:text-text-dark-secondary;
+  }
+
+  .text-muted {
+    @apply text-text-muted dark:text-text-dark-muted;
+  }
+
+  /* Professional Status Badges */
+  .badge-success {
+    @apply bg-success-100 dark:bg-success-900 text-success-800 dark:text-success-200 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-warning {
+    @apply bg-warning-100 dark:bg-warning-900 text-warning-800 dark:text-warning-200 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-error {
+    @apply bg-error-100 dark:bg-error-900 text-error-800 dark:text-error-200 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-neutral {
+    @apply bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  /* Professional Form Styles */
+  .form-input {
+    @apply w-full px-4 py-3 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100 placeholder-neutral-500 dark:placeholder-neutral-400 focus:ring-2 focus:ring-accent-500 focus:border-accent-500 transition-colors duration-200;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2;
+  }
+
+  /* Professional Layout Utilities */
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+
+  .container-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .max-width-content {
+    @apply max-w-7xl mx-auto;
+  }
+
+  /* Professional Focus States */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2 rounded-lg;
+  }
+
+  /* Professional Hover States */
+  .hover-lift {
+    @apply transition-transform duration-200 hover:-translate-y-1;
+  }
+
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+}
